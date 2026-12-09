@@ -173,13 +173,14 @@ app.post('/api/favorites/:productId', (req, res) => {
   const product = products.find((item) => item.id === req.params.productId);
   if (!product) return res.status(404).json({ message: 'Product not found.' });
 
-  const isSaved = favorites.has(product.id);
-  if (isSaved) favorites.delete(product.id);
-  else favorites.add(product.id);
+  const wasSaved = favorites.has(product.id);
+  const requestedSaved = typeof req.body?.saved === 'boolean' ? req.body.saved : !wasSaved;
+  if (requestedSaved) favorites.add(product.id);
+  else favorites.delete(product.id);
 
   res.json({
-    message: isSaved ? 'Removed from favourites.' : 'Added to favourites.',
-    saved: !isSaved,
+    message: requestedSaved ? 'Added to favourites.' : 'Removed from favourites.',
+    saved: requestedSaved,
     favorites: [...favorites]
   });
 });
