@@ -1,0 +1,14 @@
+{
+  "name": "localnest-marketplace",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A local makers marketplace built with HTML, CSS, vanilla JavaScript, Node.js and Express.",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  }
+}
