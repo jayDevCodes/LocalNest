@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#d4c3c0">
+  <meta name="description" content="Discover handmade goods from independent local makers and find something good nearby with LocalNest.">
+  <title>LocalNest — Good things, made nearby</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="backdrop-word" aria-hidden="true">LocalNest</div>
+  <div class="ambient ambient-left"></div>
+  <div class="ambient ambient-right"></div>
+
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="LocalNest home"><span class="brand-mark">L</span><span>local<span>nest</span></span></a>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a class="active" href="#marketplace">Discover</a>
+      <a href="#local-favorites">Shop local</a>
+      <a href="#market-event">Markets & events</a>
+    </nav>
+    <div class="header-actions">
+      <span class="location-pill"><i></i> Near Jaipur, India</span>
+      <button class="header-bag" id="headerBag" aria-label="Open shopping bag">♧<span id="headerBagCount">0</span></button>
+      <button class="profile-button" id="profileButton" aria-label="Open profile"><img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=100&q=85" alt="Nicky M."></button>
+    </div>
+  </header>
+
+  <main class="showcase" id="marketplace">
+    <section class="phone phone-welcome" aria-label="Welcome to LocalNest">
+      <div class="phone-shell welcome-shell">
+        <div class="phone-screen welcome-screen">
+          <div class="status-bar"><span>9:41</span><span class="status-icons">▮◔ ▰</span></div>
+          <div class="welcome-art">
+            <div class="art-orbit"></div>
+            <div class="cat-mug" role="img" aria-label="Illustration of a red cat shaped mug">
+              <div class="mug-ear ear-left"><i></i></div>
+              <div class="mug-ear ear-right"><i></i></div>
+              <div class="mug-handle"></div>
+              <div class="mug-rim"></div>
+              <div class="mug-body">
+                <div class="mug-face"><i class="eye eye-left"></i><i class="eye eye-right"></i><i class="muzzle"></i><i class="mouth"></i><i class="tear"></i></div>
+                <div class="mug-shine"></div>
+              </div>
+              <div class="mug-shadow"></div>
+            </div>
+            <span class="welcome-edition">THE MAKERS EDITION · 001</span>
+          </div>
+          <div class="welcome-copy">
+            <div class="onboarding-dots"><i class="active"></i><i></i><i></i><i></i><i></i></div>
+            <span class="eyebrow">A LITTLE MORE LOCAL</span>
+            <h1>Good things,<br>made nearby</h1>
+            <p>Explore handmade products from local creators and discover unique finds.</p>
+            <button class="start-button" id="startExploring">Start exploring <span>↗</span></button>
+          </div>
+          <div class="home-indicator"></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="phone phone-market" aria-label="LocalNest shopping marketplace">
+      <div class="phone-shell market-shell">
+        <div class="phone-screen market-screen">
+          <div class="status-bar"><span>9:41</span><span class="status-icons">▮◔ ▰</span></div>
+
+          <div class="market-header">
+            <div class="welcome-user">
+              <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=85" alt="Nicky M.">
+              <div><span>Welcome,</span><strong>Nicky M.</strong></div>
+            </div>
+            <div class="market-header-actions">
+              <button class="header-icon" id="searchToggle" aria-label="Focus search"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 4 4"></path></svg></button>
+              <button class="header-icon notification-icon" id="notifications" aria-label="Notifications"><svg viewBox="0 0 24 24"><path d="M18 9a6 6 0 0 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9M10 21h4"></path></svg><i></i></button>
+            </div>
+          </div>
+
+          <div class="market-scroll" id="marketScroll">
+            <form class="search-row" id="searchForm">
+              <label class="search-field"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="m16 16 4 4"></path></svg><input id="searchInput" type="search" placeholder="Find something lovely..." aria-label="Search handmade products"></label>
+              <button class="search-clear" id="clearSearch" type="button" aria-label="Clear search">×</button>
+            </form>
+
+            <section class="event-card" id="market-event">
+              <div class="event-copy">
+                <span class="event-kicker">THE NEIGHBOURHOOD GATHERING</span>
+                <h1 id="eventTitle">Local market<br>Jan 16–18, 2027</h1>
+                <p id="eventSubtitle">3 days of makers, music<br>and good vibes</p>
+                <button id="bookMarket">Book now <span>↗</span></button>
+              </div>
+              <div class="fan-art" aria-hidden="true"><div class="fan-handle"></div><i></i><i></i><i></i></div>
+              <span class="event-stamp">MADE<br>NEARBY</span>
+            </section>
+
+            <section class="favorites-section" id="local-favorites">
+              <div class="section-heading"><h2>Local Favorites</h2><button id="viewAllProducts">View all <span>›</span></button></div>
+              <div class="category-row" id="categoryRow" aria-label="Product categories">
+                <button class="category-chip active" data-category="All">All</button>
+                <button class="category-chip" data-category="Accessories">Accessories</button>
+                <button class="category-chip" data-category="Homeware">Home</button>
+                <button class="category-chip" data-category="Decor">Decor</button>
+                <button class="category-chip" data-category="Stationery">Paper goods</button>
+              </div>
+              <div class="product-grid" id="productGrid" aria-live="polite">
+                <div class="product-skeleton"></div><div class="product-skeleton"></div><div class="product-skeleton"></div><div class="product-skeleton"></div>
+              </div>
+            </section>
+            <div class="market-bottom-note"><span>GOOD FINDS, GOOD PEOPLE.</span><span>That's the LocalNest way ♡</span></div>
+          </div>
+
+          <nav class="bottom-nav" aria-label="Marketplace navigation">
+            <button class="bottom-item active" data-nav="home" aria-label="Home"><svg viewBox="0 0 24 24"><path d="m3 11 9-8 9 8v9a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1v-9Z"></path></svg></button>
+            <button class="bottom-item" data-nav="favorites" aria-label="Favorites"><svg viewBox="0 0 24 24"><path d="M20.8 8.8c0 5.5-8.8 11-8.8 11s-8.8-5.5-8.8-11a4.8 4.8 0 0 1 8.8-2.4 4.8 4.8 0 0 1 8.8 2.4Z"></path></svg></button>
+            <button class="bottom-item" data-nav="bag" aria-label="Shopping bag"><svg viewBox="0 0 24 24"><path d="M5 8h14l1 13H4L5 8Z"></path><path d="M9 9V6a3 3 0 0 1 6 0v3"></path></svg><i id="navBagCount">0</i></button>
+            <button class="bottom-item" data-nav="orders" aria-label="Orders"><svg viewBox="0 0 24 24"><path d="m12 3 9 5-9 5-9-5 9-5Z"></path><path d="M3 8v9l9 5 9-5V8M12 13v9"></path></svg></button>
+            <button class="bottom-item" data-nav="settings" aria-label="Settings"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"></circle><path d="m19.4 15 .1.1 1.4 1.1-1.4 2.4-1.7-.7a8 8 0 0 1-1.7 1l-.3 1.8h-2.8l-.3-1.8a8 8 0 0 1-1.7-1l-1.7.7-1.4-2.4 1.4-1.1a8 8 0 0 1 0-2l-1.4-1.1 1.4-2.4 1.7.7a8 8 0 0 1 1.7-1l.3-1.8h2.8l.3 1.8a8 8 0 0 1 1.7 1l1.7-.7 1.4 2.4-1.4 1.1a8 8 0 0 1 0 2Z"></path></svg></button>
+          </nav>
+          <div class="home-indicator market-indicator"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer"><span>© 2026 LOCALNEST</span><span>Good things, made nearby.</span><a href="#marketplace">Back to top ↑</a></footer>
+
+  <div class="modal-backdrop" id="productModal" hidden>
+    <section class="product-modal" role="dialog" aria-modal="true" aria-labelledby="modalProductName">
+      <button class="modal-close" data-close="productModal" aria-label="Close">×</button>
+      <img id="modalProductImage" src="" alt="">
+      <div class="product-modal-copy">
+        <span class="modal-maker" id="modalMaker">Made by a local creator</span>
+        <h2 id="modalProductName">Product name</h2>
+        <strong id="modalProductPrice">$0.00</strong>
+        <p id="modalProductDescription"></p>
+        <div class="product-modal-meta"><span id="modalProductLocation"></span><span id="modalProductRating">★ 4.9</span></div>
+        <button class="modal-add-button" id="modalAddToBag">Add to bag <span>↗</span></button>
+      </div>
+    </section>
+  </div>
+
+  <div class="modal-backdrop" id="cartModal" hidden>
+    <section class="cart-modal" role="dialog" aria-modal="true" aria-labelledby="cartTitle">
+      <div class="modal-heading"><div><span class="eyebrow">YOUR GOOD FINDS</span><h2 id="cartTitle">Shopping bag</h2></div><button class="modal-close" data-close="cartModal" aria-label="Close">×</button></div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-total"><span>Subtotal</span><strong id="cartTotal">$0.00</strong></div>
+      <button class="checkout-button" id="checkoutButton">Continue to checkout <span>→</span></button>
+      <p class="checkout-note">Demo checkout — no payment will be collected.</p>
+    </section>
+  </div>
+
+  <div class="modal-backdrop" id="eventModal" hidden>
+    <section class="event-modal" role="dialog" aria-modal="true" aria-labelledby="eventModalTitle">
+      <div class="modal-heading"><div><span class="eyebrow">MEET YOUR MAKERS</span><h2 id="eventModalTitle">Save your spot</h2></div><button class="modal-close" data-close="eventModal" aria-label="Close">×</button></div>
+      <p class="event-modal-copy">Join the Local Market for a weekend of independent makers, music and neighbourhood finds.</p>
+      <form id="eventForm">
+        <label>Your name<input name="name" type="text" placeholder="Nicky M." required minlength="2"></label>
+        <label>Email address<input name="email" type="email" placeholder="you@example.com" required></label>
+        <label>Tickets<select name="tickets"><option value="1">1 ticket</option><option value="2">2 tickets</option><option value="3">3 tickets</option><option value="4">4 tickets</option></select></label>
+        <button class="checkout-button" type="submit">Reserve my spot <span>↗</span></button>
+        <p class="form-message" id="eventMessage" aria-live="polite"></p>
+      </form>
+    </section>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
